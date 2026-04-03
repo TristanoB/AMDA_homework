@@ -1,0 +1,10 @@
+{
+  "rgcca_rmse_mean": 0.8762631003625371,
+  "rgcca_rmse_std": 0.10894706859514688,
+  "rgcca_r2_mean": 0.12923771101608778,
+  "rgcca_r2_std": 0.09642923324939091,
+  "baseline_rmse_mean": 0.9230070040808134,
+  "baseline_rmse_std": 0.09733390642240786,
+  "baseline_r2_mean": -0.13468884371224782,
+  "baseline_r2_std": 0.6367541211549804
+}

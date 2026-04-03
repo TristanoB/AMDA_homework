@@ -1,0 +1,61 @@
+{
+  "results": [
+    {
+      "tau": 0.0,
+      "rgcca_rmse_mean": 0.8818769344022245,
+      "rgcca_rmse_std": 0.12310641535524429,
+      "rgcca_r2_mean": 0.11802106161753384,
+      "rgcca_r2_std": 0.12793925880340895,
+      "baseline_rmse_mean": 0.9264580607489514,
+      "baseline_rmse_std": 0.10319607559422893,
+      "baseline_r2_mean": -0.24962944498187523,
+      "baseline_r2_std": 0.8000652204253476
+    },
+    {
+      "tau": 0.25,
+      "rgcca_rmse_mean": 0.8866078394157674,
+      "rgcca_rmse_std": 0.1083318904360375,
+      "rgcca_r2_mean": -0.014307511616932814,
+      "rgcca_r2_std": 0.3115157240467154,
+      "baseline_rmse_mean": 0.9264580607489514,
+      "baseline_rmse_std": 0.10319607559422893,
+      "baseline_r2_mean": -0.24962944498187523,
+      "baseline_r2_std": 0.8000652204253476
+    },
+    {
+      "tau": 0.5,
+      "rgcca_rmse_mean": 0.8984937011597154,
+      "rgcca_rmse_std": 0.1180446549063206,
+      "rgcca_r2_mean": -0.0297795242058341,
+      "rgcca_r2_std": 0.30952253683634806,
+      "baseline_rmse_mean": 0.9264580607489514,
+      "baseline_rmse_std": 0.10319607559422893,
+      "baseline_r2_mean": -0.24962944498187523,
+      "baseline_r2_std": 0.8000652204253476
+    },
+    {
+      "tau": 0.75,
+      "rgcca_rmse_mean": 0.9099941052811905,
+      "rgcca_rmse_std": 0.12442197955091985,
+      "rgcca_r2_mean": 0.004675640615129948,
+      "rgcca_r2_std": 0.1585872161748083,
+      "baseline_rmse_mean": 0.9264580607489514,
+      "baseline_rmse_std": 0.10319607559422893,
+      "baseline_r2_mean": -0.24962944498187523,
+      "baseline_r2_std": 0.8000652204253476
+    },
+    {
+      "tau": 1.0,
+      "rgcca_rmse_mean": 0.8876230928466287,
+      "rgcca_rmse_std": 0.11369421391941,
+      "rgcca_r2_mean": 0.08229208709353301,
+      "rgcca_r2_std": 0.12843076156155656,
+      "baseline_rmse_mean": 0.9264580607489514,
+      "baseline_rmse_std": 0.10319607559422893,
+      "baseline_r2_mean": -0.24962944498187523,
+      "baseline_r2_std": 0.8000652204253476
+    }
+  ],
+  "best_tau": 0.0,
+  "selection_metric": "rgcca_rmse_mean"
+}
