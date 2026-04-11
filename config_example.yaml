@@ -4,7 +4,11 @@ scheme: factorial
 max_iter: 500
 tol: 1.0e-6
 scale: true
-max_components_per_block: 10
+
+# PCA : garde assez de composantes pour expliquer 95% de la variance
+# max_components_per_block est une borne haute de sécurité (n-1 = 27 max avec n=28)
+variance_ratio: null
+max_components_per_block: 13
 
 block_tau:
   nmr: 0.8
@@ -13,16 +17,15 @@ block_tau:
   conc: 1.0
 
 connectivity:
-  - [0, 1, 1, 1]
-  - [1, 0, 1, 1]
-  - [1, 1, 0, 1]
-  - [1, 1, 1, 0]
+  - [0, 0, 0, 1]   # nmr  ↔ conc uniquement
+  - [0, 0, 0, 1]   # lcms ↔ conc uniquement
+  - [0, 0, 0, 1]   # eem  ↔ conc uniquement
+  - [1, 1, 1, 0]   # conc ↔ tous
 
 cv:
-  n_splits: 4
-  n_repeats: 5
+  n_splits: 5   # au lieu de 4
+  n_repeats: 10
 
-paths:
 paths:
   joint_mat: "dataset projet + biblio/Acar_data/EEM_NMR_LCMS.mat"
   concentrations_txt: "dataset projet + biblio/Acar_data/concentrations.txt"
